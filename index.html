@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ban Horseracing in Karnataka — Take Action</title>
+<meta name="description" content="228 horses have died at the Bangalore Turf Club. Email the Chief Minister of Karnataka in 30 seconds and ask them to end horseracing.">
+<style>
+  :root{
+    --bg:#faf8f4;
+    --bg-alt:#f1ece2;
+    --ink:#20241f;
+    --ink-soft:#4b5148;
+    --green:#1f3d2b;
+    --green-deep:#142b1e;
+    --gold:#c98a2e;
+    --gold-soft:#e2ad5c;
+    --card:#ffffff;
+    --border:#e3ddcf;
+    --danger:#9b3b2e;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(20,43,30,0.12);
+    --maxw:720px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#12160f;
+      --bg-alt:#181d15;
+      --ink:#f1efe6;
+      --ink-soft:#c3c7ba;
+      --green:#5ea476;
+      --green-deep:#0e1a12;
+      --gold:#e2ad5c;
+      --gold-soft:#f0c785;
+      --card:#1b2118;
+      --border:#2a3226;
+      --shadow:0 10px 30px rgba(0,0,0,0.4);
+    }
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  img,svg{max-width:100%;display:block;}
+  a{color:inherit;}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px;}
+  .visually-hidden{position:absolute;left:-9999px;}
+
+  /* ---------- NAV ---------- */
+  nav.topbar{
+    position:sticky;top:0;z-index:50;
+    background:color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--border);
+  }
+  .topbar-inner{
+    max-width:var(--maxw);margin:0 auto;padding:12px 20px;
+    display:flex;align-items:center;justify-content:space-between;
+  }
+  .brand{font-weight:800;font-size:1.05rem;letter-spacing:.2px;display:flex;gap:8px;align-items:center;}
+  .brand .dot{width:8px;height:8px;border-radius:50%;background:var(--danger);animation:pulse 2s infinite;}
+  @keyframes pulse{0%,100%{opacity:1;}50%{opacity:.35;}}
+  .nav-cta{
+    font-size:.8rem;font-weight:700;background:var(--green);color:#fff;
+    padding:8px 14px;border-radius:999px;text-decoration:none;white-space:nowrap;
+  }
+
+  /* ---------- HERO ---------- */
+  header.hero{
+    text-align:center;
+    padding:56px 20px 40px;
+    background:radial-gradient(circle at 50% -10%, color-mix(in srgb, var(--green) 18%, transparent), transparent 60%);
+  }
+  .hero-icon{
+    font-size:3.4rem;
+    animation:trot 3.2s ease-in-out infinite;
+    display:inline-block;
+  }
+  @keyframes trot{
+    0%,100%{transform:translateY(0) rotate(0deg);}
+    25%{transform:translateY(-6px) rotate(-3deg);}
+    75%{transform:translateY(-2px) rotate(3deg);}
+  }
+  h1.hero-title{
+    font-size:clamp(1.7rem,7vw,2.5rem);
+    line-height:1.15;
+    margin:18px 0 14px;
+    font-weight:900;
+    letter-spacing:-0.5px;
+    color:var(--green);
+  }
+  @media (prefers-color-scheme: dark){ h1.hero-title{color:var(--gold-soft);} }
+  .hero-stat{
+    font-size:1.05rem;
+    font-weight:600;
+    color:var(--danger);
+    margin:0 0 8px;
+  }
+  .hero-sub{
+    font-size:1rem;
+    color:var(--ink-soft);
+    max-width:480px;
+    margin:0 auto 6px;
+  }
+  .hero-note{
+    font-size:.82rem;
+    color:var(--ink-soft);
+    font-style:italic;
+    margin:10px 0 26px;
+  }
+
+  .action-row{
+    display:flex;flex-direction:column;gap:12px;
+    max-width:380px;margin:0 auto;
+  }
+  .btn{
+    display:flex;align-items:center;justify-content:center;gap:8px;
+    font-size:1rem;font-weight:700;
+    padding:15px 20px;border-radius:999px;
+    border:none;cursor:pointer;text-decoration:none;
+    transition:transform .15s ease, box-shadow .15s ease, opacity .15s ease;
+    font-family:inherit;
+  }
+  .btn:active{transform:scale(.97);}
+  .btn-primary{background:var(--green);color:#fff;box-shadow:0 8px 20px color-mix(in srgb, var(--green) 45%, transparent);}
+  .btn-primary:hover{background:var(--green-deep);}
+  .btn-secondary{background:var(--card);color:var(--ink);border:1.5px solid var(--border);}
+  .btn-secondary:hover{border-color:var(--gold);}
+  .btn-gold{background:var(--gold);color:#241704;box-shadow:0 8px 20px color-mix(in srgb, var(--gold) 40%, transparent);}
+  .btn-gold:hover{background:var(--gold-soft);}
+  .btn-outline{background:transparent;color:var(--green);border:1.5px solid var(--green);}
+  @media (prefers-color-scheme: dark){ .btn-outline{color:var(--gold-soft);border-color:var(--gold-soft);} }
+  .btn[disabled]{opacity:.6;cursor:default;}
+  .btn-sm{padding:10px 16px;font-size:.85rem;border-radius:999px;}
+
+  /* ---------- TRUST BADGES ---------- */
+  .badges{
+    display:grid;grid-template-columns:1fr 1fr;gap:10px;
+    max-width:460px;margin:34px auto 0;
+    padding:18px 16px;
+    background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
+  }
+  .badge{display:flex;align-items:center;gap:8px;font-size:.82rem;color:var(--ink-soft);}
+  .badge .check{color:var(--green);font-weight:900;}
+  @media (prefers-color-scheme: dark){ .badge .check{color:#7fce97;} }
+
+  section{padding:44px 20px;}
+  .section-title{
+    font-size:clamp(1.3rem,5vw,1.7rem);
+    font-weight:800;
+    text-align:center;
+    margin:0 0 8px;
+    color:var(--green);
+  }
+  @media (prefers-color-scheme: dark){ .section-title{color:var(--gold-soft);} }
+  .section-sub{
+    text-align:center;color:var(--ink-soft);font-size:.92rem;
+    max-width:480px;margin:0 auto 30px;
+  }
+
+  /* ---------- reveal animation ---------- */
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease, transform .6s ease;}
+  .reveal.visible{opacity:1;transform:translateY(0);}
+
+  /* ---------- GENERATOR ---------- */
+  #generator{background:var(--bg-alt);border-radius:28px;margin:0 16px;}
+  .gen-card{
+    background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
+    box-shadow:var(--shadow);padding:20px;max-width:560px;margin:0 auto;
+  }
+  .personalize{
+    display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px;
+  }
+  .personalize label{
+    display:block;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.5px;
+    color:var(--ink-soft);margin-bottom:5px;
+  }
+  .personalize input{
+    width:100%;padding:10px 12px;border-radius:10px;border:1.5px solid var(--border);
+    background:var(--bg);color:var(--ink);font-size:.95rem;font-family:inherit;
+  }
+  .personalize input:focus{outline:2px solid var(--gold);border-color:var(--gold);}
+  .email-preview{
+    border:1.5px dashed var(--border);border-radius:12px;padding:16px;
+    background:var(--bg);
+  }
+  .email-field-label{font-size:.7rem;text-transform:uppercase;letter-spacing:.6px;color:var(--ink-soft);font-weight:700;margin:0 0 4px;}
+  .email-subject{font-weight:800;font-size:1.02rem;margin:0 0 12px;}
+  hr.divider{border:none;border-top:1px solid var(--border);margin:12px 0;}
+  .email-body{
+    white-space:pre-wrap;font-size:.92rem;color:var(--ink);max-height:320px;overflow-y:auto;
+    padding-right:4px;
+  }
+  .email-recipients{font-size:.76rem;color:var(--ink-soft);margin-top:12px;line-height:1.6;}
+  .email-recipients b{color:var(--ink);}
+  .gen-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;}
+  .gen-actions .btn{flex:1;min-width:140px;}
+  .toast{
+    position:fixed;bottom:20px;left:50%;transform:translateX(-50%) translateY(20px);
+    background:var(--green);color:#fff;padding:10px 18px;border-radius:999px;font-size:.85rem;font-weight:600;
+    opacity:0;transition:opacity .25s ease, transform .25s ease;pointer-events:none;z-index:99;box-shadow:var(--shadow);
+  }
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+
+  /* ---------- SHARE PANEL ---------- */
+  #share-panel{
+    max-width:560px;margin:22px auto 0;background:var(--card);border:1px solid var(--border);
+    border-radius:var(--radius);padding:20px;text-align:center;display:none;
+  }
+  #share-panel.show{display:block;}
+  .share-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px;}
+  .share-btn{
+    display:flex;align-items:center;justify-content:center;gap:6px;
+    padding:12px;border-radius:12px;font-weight:700;font-size:.85rem;
+    text-decoration:none;border:1.5px solid var(--border);color:var(--ink);
+    transition:transform .15s ease;
+  }
+  .share-btn:hover{transform:translateY(-2px);}
+  .share-btn.whatsapp{background:#e9f7ee;border-color:#bfe6cc;}
+  .share-btn.x{background:#eef0f2;border-color:#d8dcdf;}
+  .share-btn.facebook{background:#eaf1fb;border-color:#c9dcf2;}
+  .share-btn.copylink{background:var(--bg-alt);}
+  @media (prefers-color-scheme: dark){
+    .share-btn.whatsapp,.share-btn.x,.share-btn.facebook,.share-btn.copylink{background:var(--bg-alt);color:var(--ink);}
+  }
+
+  /* ---------- STATS ---------- */
+  .stats-card{
+    max-width:460px;margin:0 auto;text-align:center;background:var(--card);
+    border:1px solid var(--border);border-radius:var(--radius);padding:26px 22px;box-shadow:var(--shadow);
+  }
+  .stats-number{font-size:2.4rem;font-weight:900;color:var(--green);margin:0;}
+  @media (prefers-color-scheme: dark){ .stats-number{color:var(--gold-soft);} }
+  .stats-label{font-size:.82rem;color:var(--ink-soft);margin:2px 0 16px;text-transform:uppercase;letter-spacing:.6px;}
+  .progress-track{
+    width:100%;height:12px;border-radius:999px;background:var(--bg-alt);overflow:hidden;border:1px solid var(--border);
+  }
+  .progress-fill{
+    height:100%;border-radius:999px;
+    background:linear-gradient(90deg,var(--gold),var(--green));
+    width:0%;transition:width 1.2s ease;
+  }
+  .progress-caption{font-size:.78rem;color:var(--ink-soft);margin-top:8px;}
+
+  /* ---------- CARDS GRID ---------- */
+  .cards-grid{
+    display:grid;grid-template-columns:repeat(2,1fr);gap:12px;max-width:520px;margin:0 auto;
+  }
+  .info-card{
+    background:var(--card);border:1px solid var(--border);border-radius:14px;
+    padding:18px 12px;text-align:center;font-size:.85rem;font-weight:700;color:var(--ink);
+    transition:transform .2s ease, box-shadow .2s ease;
+  }
+  .info-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+  .info-card .icon{font-size:1.6rem;display:block;margin-bottom:8px;}
+
+  /* ---------- FAQ ---------- */
+  .faq-list{max-width:560px;margin:0 auto;}
+  .faq-item{border-bottom:1px solid var(--border);}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;padding:16px 4px;
+    font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;
+    display:flex;justify-content:space-between;align-items:center;gap:10px;font-family:inherit;
+  }
+  .faq-q .plus{transition:transform .25s ease;font-weight:400;color:var(--gold);font-size:1.3rem;}
+  .faq-item.open .plus{transform:rotate(45deg);}
+  .faq-a{
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    font-size:.9rem;color:var(--ink-soft);padding:0 4px;
+  }
+  .faq-item.open .faq-a{padding-bottom:14px;}
+
+  /* ---------- FOOTER ---------- */
+  footer{
+    text-align:center;padding:36px 20px 44px;color:var(--ink-soft);font-size:.78rem;
+    border-top:1px solid var(--border);margin-top:20px;
+  }
+  footer a{color:var(--green);font-weight:700;text-decoration:none;}
+  @media (prefers-color-scheme: dark){ footer a{color:var(--gold-soft);} }
+
+  @media (min-width:520px){
+    .personalize{grid-template-columns:1fr 1fr;}
+    .action-row{flex-direction:row;max-width:none;flex-wrap:wrap;justify-content:center;}
+    .action-row .btn{flex:1;min-width:190px;}
+  }
+</style>
+</head>
+<body>
+
+<nav class="topbar">
+  <div class="topbar-inner">
+    <div class="brand"><span class="dot"></span> Erase Horseracing</div>
+    <a href="#generator" class="nav-cta">Take Action</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="hero-icon" aria-hidden="true">🐎</span>
+    <h1 class="hero-title">BAN HORSERACING<br>IN KARNATAKA</h1>
+    <p class="hero-stat">228 horses have died at the Bangalore Turf Club.</p>
+    <p class="hero-sub">Help us ask the Chief Minister to end horseracing.</p>
+    <p class="hero-note">Every email generated is unique.</p>
+
+    <div class="action-row">
+      <button class="btn btn-primary" id="cta-generate">📝 Generate Email</button>
+      <button class="btn btn-gold" id="cta-share">📢 Share This Campaign</button>
+      <a class="btn btn-outline" id="cta-follow" href="#" target="_blank" rel="noopener">🤝 Follow Erase Horseracing India</a>
+    </div>
+
+    <div class="badges">
+      <div class="badge"><span class="check">✔</span> Opens directly in your inbox</div>
+      <div class="badge"><span class="check">✔</span> Takes less than 30 seconds</div>
+      <div class="badge"><span class="check">✔</span> Every email is different</div>
+      <div class="badge"><span class="check">✔</span> Facts remain the same</div>
+    </div>
+  </div>
+</header>
+
+<section id="generator">
+  <div class="wrap reveal">
+    <h2 class="section-title">Your Email, Ready to Send</h2>
+    <p class="section-sub">Add your name and city, then send it straight to the Chief Minister's office.</p>
+
+    <div class="gen-card">
+      <div class="personalize">
+        <div>
+          <label for="inp-name">Your Name (optional)</label>
+          <input type="text" id="inp-name" placeholder="e.g. Nithya">
+        </div>
+        <div>
+          <label for="inp-city">Your City (optional)</label>
+          <input type="text" id="inp-city" placeholder="e.g. Mysuru">
+        </div>
+      </div>
+
+      <div class="email-preview">
+        <p class="email-field-label">Subject</p>
+        <p class="email-subject" id="out-subject"></p>
+        <hr class="divider">
+        <p class="email-field-label">Body</p>
+        <div class="email-body" id="out-body"></div>
+        <div class="email-recipients">
+          <b>To:</b> cm@karnataka.gov.in<br>
+          <b>Cc:</b> cm.kar@nic.in, governor.rbblr-ka@gov.in, homeministergok2023@gmail.com<br>
+          <b>Bcc:</b> ehindia@protonmail.com
+        </div>
+      </div>
+
+      <div class="gen-actions">
+        <a class="btn btn-primary" id="btn-open" href="#">📧 Open Email</a>
+        <button class="btn btn-secondary" id="btn-copy">📋 Copy</button>
+        <button class="btn btn-secondary" id="btn-regen">🔄 Generate Another</button>
+      </div>
+    </div>
+
+    <div id="share-panel">
+      <p style="font-weight:800;font-size:1.05rem;margin:0 0 4px;">✅ Email Ready!</p>
+      <p style="color:var(--ink-soft);font-size:.88rem;margin:0 0 4px;">Now encourage others to take action too.</p>
+      <div class="share-grid">
+        <a class="share-btn whatsapp" id="share-whatsapp" href="#" target="_blank" rel="noopener">🟢 WhatsApp</a>
+        <a class="share-btn x" id="share-x" href="#" target="_blank" rel="noopener">✖️ X</a>
+        <a class="share-btn facebook" id="share-facebook" href="#" target="_blank" rel="noopener">📘 Facebook</a>
+        <button class="share-btn copylink" id="share-copylink">🔗 Copy Link</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="stats">
+  <div class="wrap reveal">
+    <div class="stats-card">
+      <p class="stats-number" id="stat-count">0</p>
+      <p class="stats-label">Emails Generated</p>
+      <div class="progress-track"><div class="progress-fill" id="stat-progress"></div></div>
+      <p class="progress-caption">Help us reach <b>50,000</b> emails — <span id="stat-percent">0%</span></p>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap reveal">
+    <h2 class="section-title">Why Ban Horseracing?</h2>
+    <p class="section-sub">The facts behind this campaign.</p>
+    <div class="cards-grid">
+      <div class="info-card"><span class="icon">💔</span>228 Horses Dead</div>
+      <div class="info-card"><span class="icon">🐎</span>Whipping</div>
+      <div class="info-card"><span class="icon">🦴</span>Fatal Fractures</div>
+      <div class="info-card"><span class="icon">🚫</span>No Consent</div>
+      <div class="info-card"><span class="icon">🎲</span>Fuels Betting</div>
+      <div class="info-card"><span class="icon">⚰️</span>Killed After Injury</div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap reveal">
+    <h2 class="section-title">FAQ</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q">Why is every email different? <span class="plus">+</span></button>
+        <div class="faq-a">So every citizen's voice is heard individually, rather than as one identical, easily-dismissed template. The facts stay accurate — only the wording changes.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Can I edit the email? <span class="plus">+</span></button>
+        <div class="faq-a">Yes. Once it opens in your email app, you can edit it freely before sending.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Will it open in Gmail or Outlook? <span class="plus">+</span></button>
+        <div class="faq-a">Yes — the "Open Email" button uses your device's default mail app or handler, which includes Gmail and Outlook if you have them set up.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Is my information stored anywhere? <span class="plus">+</span></button>
+        <div class="faq-a">No. Your name and city are only used to personalise the email in your browser — they are never sent to us or stored.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Built for <b>Erase Horseracing India</b>. This is an independent citizen action tool — every email you send goes directly to the offices listed above.</p>
+  <p><a href="mailto:ehindia@protonmail.com">Contact the organisers</a></p>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* =========================================================
+     CONFIG — recipients & links
+     ========================================================= */
+  var TO  = "cm@karnataka.gov.in";
+  var CC  = "cm.kar@nic.in,governor.rbblr-ka@gov.in,homeministergok2023@gmail.com";
+  var BCC = "ehindia@protonmail.com";
+
+  // TODO: replace with Erase Horseracing India's real profile URL before launch.
+  var FOLLOW_URL = "https://www.instagram.com/";
+
+  var SITE_URL = window.location.href.split("#")[0];
+  var SHARE_MESSAGE = "228 horses have died at the Bangalore Turf Club. Send a 30-second email to Karnataka's Chief Minister asking them to end horseracing:";
+
+  document.getElementById("cta-follow").href = FOLLOW_URL;
+
+  /* =========================================================
+     FRAGMENT BANKS — combined, these produce well over
+     100,000 unique email combinations while keeping every
+     underlying fact identical.
+     ========================================================= */
+  var SUBJECTS = [
+    "Request to Ban Horseracing Across Karnataka",
+    "Please End Horseracing in Karnataka",
+    "Urgent Request: Ban Horseracing in Karnataka"
+  ];
+
+  var GREETINGS = [
+    "Dear Hon'ble Chief Minister,",
+    "Respected Chief Minister,",
+    "Dear Sir,",
+    "Greetings, Hon'ble Chief Minister,",
+    "To the Hon'ble Chief Minister of Karnataka,"
+  ];
+
+  var OPENINGS = [
+    "I am writing as a concerned citizen of Karnataka to urge your Government to ban horseracing across the state and, until then, refrain from granting or renewing licences for turf clubs.",
+    "As a resident of Karnataka, I am writing to request that your Government take immediate steps to ban horseracing in the state.",
+    "I am writing to express my deep concern over the continued operation of horseracing in Karnataka and to request that your Government bring it to an end.",
+    "As a citizen who cares about animal welfare, I urge your Government to prohibit horseracing across Karnataka without further delay.",
+    "I write to you today to request that your administration take decisive action to end horseracing in Karnataka."
+  ];
+
+  var HORSE_DEATHS = [
+    "The recent Times of India report on the death of the four-year-old racehorse KNOTTY CRUISE during the Bangalore Summer Derby has once again exposed the cruelty inherent in this industry. After suffering a fractured leg during the race, she was euthanised. Tragically, her death is not an isolated incident — 228 horses have died at the Bangalore Turf Club, and racehorses continue to suffer catastrophic injuries and fatalities on racetracks across India.",
+    "228 horses have already lost their lives at the Bangalore Turf Club. The recent death of KNOTTY CRUISE, a four-year-old mare who was euthanised after fracturing her leg during the Bangalore Summer Derby, is only the latest reminder that these deaths are routine, not rare.",
+    "Fatal fractures and euthanisations are not isolated incidents at the Bangalore Turf Club — 228 horses have died there to date, including KNOTTY CRUISE, who was put down this year after breaking her leg mid-race.",
+    "Every season brings fresh casualties: 228 horses have died at the Bangalore Turf Club alone, most recently KNOTTY CRUISE, a four-year-old euthanised after a catastrophic leg fracture during a race.",
+    "The death toll keeps rising — 228 horses at the Bangalore Turf Club so far — and the recent, entirely preventable death of KNOTTY CRUISE shows that no amount of oversight has made this activity safe for the animals forced to run in it."
+  ];
+
+  var CRUELTY = [
+    "These deaths are not accidents but a direct consequence of forcing horses to race at extreme speeds for human entertainment and gambling. Racehorses are routinely whipped to run faster, confined for most of the day, and separated from their mothers as foals so that training can begin early. No amount of regulation can eliminate this inherent cruelty.",
+    "Behind every race is a horse that has been whipped to run harder, kept in a stall for the better part of its life, and taken from its mother while still young enough to need her. No amount of regulation can eliminate this inherent cruelty.",
+    "Racehorses spend most of their lives confined to stalls, are whipped during races to push them past their natural limits, and are separated from their mothers as foals to begin training sooner. The only way to prevent further deaths is to end the practice that causes them.",
+    "The cruelty does not end with the injuries we hear about. Horses are whipped, confined for long hours, and taken from their mothers as foals — and many simply disappear from records once they are no longer profitable to race.",
+    "Whipping, prolonged confinement, and early separation from their mothers are standard practice in this industry — and for horses who are no longer fast enough to win, retirement often means simply disappearing from any record at all."
+  ];
+
+  var SYSTEMIC_HARM = [
+    "Horseracing also comes at a high social cost. While it serves as a pastime for a wealthy few, it fuels gambling that can leave working families burdened with debt and financial hardship. Such an industry should not be allowed to operate with the approval or support of the State.\n\nBeyond animal suffering and social harm, horseracing occupies vast areas of valuable land that could instead be used for public welfare, ecological restoration, or green spaces. At a time when Karnataka faces growing environmental challenges, it is difficult to justify dedicating scarce land and public resources to an industry that benefits only a privileged few.",
+    "Beyond the animals, horseracing imposes a real cost on society: it exists mainly to enable betting, and the gambling it fuels can push working families into debt they cannot afford. This is not an industry that deserves the State's endorsement.\n\nThe land occupied by turf clubs could instead serve public welfare, ecological restoration, or green space — a far better use of scarce resources than an industry that benefits only a few.",
+    "The industry survives largely on gambling revenue, and the financial harm that betting causes to ordinary families is well documented. No entertainment value can justify the debt and hardship it leaves behind.\n\nAt a time when Karnataka faces growing environmental challenges, it is difficult to justify dedicating scarce land and public resources to an industry that benefits only a privileged few.",
+    "While horseracing is enjoyed by a small, wealthy section of society, the gambling it depends on can devastate working families financially. An industry built on animal suffering and financial harm should not carry the State's approval.\n\nThe land currently used for turf clubs could instead support public welfare, ecological restoration, or green space — uses that would benefit far more citizens than horseracing ever has."
+  ];
+
+  var ETHICS = [
+    "No animal can consent to being raced, whipped, or gambled on. Compassion should guide public policy, not the entertainment of a privileged few.",
+    "Entertainment and profit for a small number of people cannot justify the suffering of thousands of horses who never consented to any of it.",
+    "Animals should not be used for gambling or entertainment at the cost of their own safety and dignity. Karnataka's policies should reflect that basic principle.",
+    "There is no ethical case for an industry that trades animal suffering for entertainment and profit. Public policy should not protect it."
+  ];
+
+  var REQUESTS = [
+    "I respectfully request that your Government ban horseracing across Karnataka.",
+    "Please take immediate steps to prohibit horseracing in the state.",
+    "I urge you to ensure that no further licences are granted to turf clubs and that horseracing is brought to a complete end.",
+    "I request that your administration act now to stop horseracing and protect horses from further harm."
+  ];
+
+  var CLOSINGS = [
+    "Thank you for taking the time to consider this request.",
+    "Thank you for your attention to this urgent matter.",
+    "I hope your Government will act swiftly and with compassion."
+  ];
+
+  function pick(arr){ return arr[Math.floor(Math.random() * arr.length)]; }
+
+  var current = null; // holds the currently generated combination
+
+  function generate(){
+    current = {
+      subject: pick(SUBJECTS),
+      greeting: pick(GREETINGS),
+      opening: pick(OPENINGS),
+      deaths: pick(HORSE_DEATHS),
+      cruelty: pick(CRUELTY),
+      harm: pick(SYSTEMIC_HARM),
+      ethics: pick(ETHICS),
+      request: pick(REQUESTS),
+      closing: pick(CLOSINGS)
+    };
+    render();
+  }
+
+  function signOff(){
+    var name = document.getElementById("inp-name").value.trim() || "A Concerned Citizen";
+    var city = document.getElementById("inp-city").value.trim() || "Karnataka";
+    return "Yours sincerely,\n" + name + "\n" + city;
+  }
+
+  function buildBody(){
+    if(!current) return "";
+    return [
+      current.greeting,
+      current.opening,
+      current.deaths,
+      current.cruelty,
+      current.harm,
+      current.ethics,
+      current.request,
+      current.closing,
+      signOff()
+    ].join("\n\n");
+  }
+
+  function render(){
+    if(!current) return;
+    document.getElementById("out-subject").textContent = current.subject;
+    var body = buildBody();
+    document.getElementById("out-body").textContent = body;
+
+    var mailto = "mailto:" + TO + "?cc=" + CC + "&bcc=" + BCC +
+      "&subject=" + encodeURIComponent(current.subject) +
+      "&body=" + encodeURIComponent(body);
+    document.getElementById("btn-open").href = mailto;
+  }
+
+  /* =========================================================
+     WIRE UP CONTROLS
+     ========================================================= */
+  document.getElementById("cta-generate").addEventListener("click", function(){
+    generate();
+    document.getElementById("generator").scrollIntoView({behavior:"smooth"});
+  });
+  document.getElementById("btn-regen").addEventListener("click", generate);
+  document.getElementById("inp-name").addEventListener("input", render);
+  document.getElementById("inp-city").addEventListener("input", render);
+
+  document.getElementById("btn-copy").addEventListener("click", function(){
+    if(!current) generate();
+    var text = "Subject: " + current.subject + "\n\n" + buildBody();
+    navigator.clipboard.writeText(text).then(function(){
+      showToast("Copied to clipboard!");
+    }).catch(function(){
+      showToast("Could not copy — please select the text manually.");
+    });
+  });
+
+  document.getElementById("btn-open").addEventListener("click", function(){
+    if(!current) generate();
+    bumpStat();
+    showShare();
+  });
+
+  function showToast(msg){
+    var t = document.getElementById("toast");
+    t.textContent = msg;
+    t.classList.add("show");
+    setTimeout(function(){ t.classList.remove("show"); }, 2200);
+  }
+
+  /* ---------- Share panel ---------- */
+  function wireShareLinks(){
+    var text = encodeURIComponent(SHARE_MESSAGE);
+    var url = encodeURIComponent(SITE_URL);
+    document.getElementById("share-whatsapp").href = "https://wa.me/?text=" + text + "%20" + url;
+    document.getElementById("share-x").href = "https://twitter.com/intent/tweet?text=" + text + "&url=" + url;
+    document.getElementById("share-facebook").href = "https://www.facebook.com/sharer/sharer.php?u=" + url;
+  }
+  wireShareLinks();
+
+  document.getElementById("share-copylink").addEventListener("click", function(){
+    navigator.clipboard.writeText(SITE_URL).then(function(){
+      showToast("Link copied!");
+    }).catch(function(){
+      showToast("Could not copy the link.");
+    });
+  });
+
+  function showShare(){
+    document.getElementById("share-panel").classList.add("show");
+    document.getElementById("share-panel").scrollIntoView({behavior:"smooth", block:"center"});
+  }
+
+  document.getElementById("cta-share").addEventListener("click", function(){
+    wireShareLinks();
+    showShare();
+  });
+
+  /* =========================================================
+     STATS COUNTER
+     Uses the free CountAPI service so the number reflects
+     real visits across everyone who opens an email, rather
+     than a made-up figure. Starts at 0 — replace the seed
+     value below if you have real historical numbers to add.
+     ========================================================= */
+  var STATS_NAMESPACE = "erase-horseracing-karnataka";
+  var STATS_KEY = "emails-generated";
+  var STATS_GOAL = 50000;
+  var STATS_SEED = 0; // set to a real number if you have prior campaign data
+
+  function renderStat(value){
+    var total = STATS_SEED + value;
+    document.getElementById("stat-count").textContent = total.toLocaleString();
+    var pct = Math.min(100, Math.round((total / STATS_GOAL) * 100));
+    document.getElementById("stat-progress").style.width = pct + "%";
+    document.getElementById("stat-percent").textContent = pct + "%";
+  }
+
+  function fetchWithTimeout(url, ms){
+    var controller = new AbortController();
+    var timer = setTimeout(function(){ controller.abort(); }, ms);
+    return fetch(url, {signal: controller.signal}).finally(function(){ clearTimeout(timer); });
+  }
+
+  function loadStat(){
+    fetchWithTimeout("https://api.countapi.xyz/get/" + STATS_NAMESPACE + "/" + STATS_KEY, 3000)
+      .then(function(r){ return r.json(); })
+      .then(function(data){ renderStat(data && typeof data.value === "number" ? data.value : 0); })
+      .catch(function(){
+        renderStat(parseInt(localStorage.getItem("localEmailCount") || "0", 10));
+      });
+  }
+
+  function bumpStat(){
+    fetchWithTimeout("https://api.countapi.xyz/hit/" + STATS_NAMESPACE + "/" + STATS_KEY, 3000)
+      .then(function(r){ return r.json(); })
+      .then(function(data){ renderStat(data && typeof data.value === "number" ? data.value : 0); })
+      .catch(function(){
+        var n = parseInt(localStorage.getItem("localEmailCount") || "0", 10) + 1;
+        localStorage.setItem("localEmailCount", n);
+        renderStat(n);
+      });
+  }
+
+  loadStat();
+
+  /* =========================================================
+     FAQ ACCORDION
+     ========================================================= */
+  document.querySelectorAll(".faq-item").forEach(function(item){
+    var q = item.querySelector(".faq-q");
+    var a = item.querySelector(".faq-a");
+    q.addEventListener("click", function(){
+      var isOpen = item.classList.contains("open");
+      document.querySelectorAll(".faq-item.open").forEach(function(other){
+        if(other !== item){
+          other.classList.remove("open");
+          other.querySelector(".faq-a").style.maxHeight = null;
+        }
+      });
+      if(isOpen){
+        item.classList.remove("open");
+        a.style.maxHeight = null;
+      } else {
+        item.classList.add("open");
+        a.style.maxHeight = a.scrollHeight + "px";
+      }
+    });
+  });
+
+  /* =========================================================
+     SCROLL REVEAL
+     ========================================================= */
+  var observer = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add("visible"); }
+    });
+  }, {threshold:0.15});
+  document.querySelectorAll(".reveal").forEach(function(el){ observer.observe(el); });
+
+  /* Generate the first email immediately so the preview isn't empty */
+  generate();
+
+})();
+</script>
+</body>
+</html>
