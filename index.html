@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ban Horseracing in Karnataka — Take Action</title>
 <meta name="description" content="228 horses have died at the Bangalore Turf Club. Email the Chief Minister of Karnataka in 30 seconds and ask them to end horseracing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#faf8f4;
@@ -63,9 +66,14 @@
     max-width:var(--maxw);margin:0 auto;padding:12px 20px;
     display:flex;align-items:center;justify-content:space-between;
   }
-  .brand{font-weight:800;font-size:1.05rem;letter-spacing:.2px;display:flex;gap:8px;align-items:center;}
-  .brand .dot{width:8px;height:8px;border-radius:50%;background:var(--danger);animation:pulse 2s infinite;}
-  @keyframes pulse{0%,100%{opacity:1;}50%{opacity:.35;}}
+  .brand{
+    font-family:'Montserrat',sans-serif;font-weight:700;font-size:1rem;
+    letter-spacing:.1px;display:flex;gap:9px;align-items:center;
+  }
+  .brand-mark{
+    width:46px;height:24px;object-fit:cover;object-position:50% 55%;
+    border-radius:5px;flex-shrink:0;
+  }
   .nav-cta{
     font-size:.8rem;font-weight:700;background:var(--green);color:#fff;
     padding:8px 14px;border-radius:999px;text-decoration:none;white-space:nowrap;
@@ -295,7 +303,7 @@
 
 <nav class="topbar">
   <div class="topbar-inner">
-    <div class="brand"><span class="dot"></span> Erase Horseracing</div>
+    <div class="brand"><img class="brand-mark" src="assets/horse-mark.png" alt="Erase Horseracing India"> Erase Horseracing</div>
     <a href="#generator" class="nav-cta">Take Action</a>
   </div>
 </nav>
